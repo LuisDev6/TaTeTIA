@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ta Te Ti Premium</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="game-container">
+        <header>
+            <h1>Ta Te Ti</h1>
+            <div class="turn-indicator" id="turnIndicator">
+                Turno de: <span class="current-player">X</span>
+            </div>
+        </header>
+
+        <div class="board" id="board">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+
+        <div class="controls">
+            <button id="restartBtn" class="btn">Reiniciar Juego</button>
+        </div>
+
+        <!-- Modal de fin de juego -->
+        <div class="overlay hidden" id="overlay"></div>
+        <div class="modal hidden" id="resultModal">
+            <h2 id="resultMessage">¡Jugador X gana!</h2>
+            <button id="playAgainBtn" class="btn btn-primary">Jugar de nuevo</button>
+        </div>
+    </main>
+
+    <!-- Cargamos los scripts como módulos -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
